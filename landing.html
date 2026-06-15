@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Page</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+}
+
+header{
+    background:#222;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(to right,#0f2027,#203a43,#2c5364);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#ff9800;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.features{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.features h2{
+    margin-bottom:30px;
+}
+
+.feature-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    background:#f4f4f4;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.about{
+    padding:60px 40px;
+    background:#e8f0fe;
+    text-align:center;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">My Landing Page</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Our Website</h1>
+
+    <p>
+        Build amazing projects and improve your web
+        development skills with creativity and practice.
+    </p>
+
+    <a href="#" class="btn">Get Started</a>
+</section>
+
+<section class="features">
+
+    <h2>Our Features</h2>
+
+    <div class="feature-box">
+
+        <div class="card">
+            <h3>Fast Performance</h3>
+            <p>
+                Optimized design for better user experience.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Responsive Design</h3>
+            <p>
+                Works smoothly on mobile, tablet and desktop.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Easy to Use</h3>
+            <p>
+                Clean interface that anyone can use easily.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about">
+
+    <h2>About Us</h2>
+
+    <p>
+        This landing page is designed using HTML and CSS.
+        It demonstrates layouts, sections, navigation bars,
+        cards, buttons and responsive design principles.
+    </p>
+
+</section>
+
+<footer>
+    <p>© 2026 Landing Page Project | Created by Kranthi Kumar</p>
+</footer>
+
+</body>
+</html>
